@@ -1,228 +1,36 @@
-<div align="center">
+# Raj Modi
 
-<!-- ================= 1. CINEMATIC HEADER ================= -->
-<img width="100%" src="./header_crisp.svg" alt="Raj Modi - Software Development Engineer | Data Scientist & Analyst | QA Tools & Test Development" />
+Final-year B.Tech student in Computer Science (AI and Data Science) at MIT World Peace University, Pune. CGPA 8.22, graduating in June 2027.
 
-<br/>
+**Open to internships from January to June 2027** in data science, data analysis or AI.
 
-<!-- ================= 2. ROLE TYPEWRITER TERMINAL ================= -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=1200&color=38BDF8&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=860&height=50&lines=Software+Development+Engineer;Data+Scientist+%26+Analyst;QA+Tools+%26+Test+Development" alt="Typing SVG" />
+[Portfolio](https://raj-modi-iota.vercel.app) · [LinkedIn](https://linkedin.com/in/rajmodi2004) · [Résumé](https://raj-modi-iota.vercel.app/Raj_Modi_Resume.pdf)
 
-</div>
+Most of my projects do one thing: they check a claim against evidence, and say where the check fails.
 
-<!-- ================= 4. BIOMETRIC ASCII ARCHITECTURE TERMINAL ================= -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
-    <img alt="Raj Modi ASCII Terminal Architecture" src="./dark_mode.svg" width="100%">
-  </picture>
-</p>
+## Start with these
 
----
+| Project | What it does | Checked result | Limit |
+|---|---|---|---|
+| [Phantom Hunter](https://github.com/rajmodi262/phantom-hunter) · [demo](https://rajmodi262.github.io/phantom-hunter/) | Reads news on 398 planned data centres and keeps only proven facts. Team of four. | Caught 98.5% of 5,301 planted errors | Before building starts, its score is no better than chance |
+| [Verita v2](https://github.com/rajmodi262/verita-v2) · [demo](https://verita-v2-web.onrender.com) | Finds money laundering in payments and drafts signed reports | F1 score 50.3%, against 7.3% for fixed rules | Synthetic data only |
+| [PharmaTarget](https://github.com/rajmodi262/pharmatarget) | Turns 80 million rows of Medicare data into a list of doctors to visit | 1.19 times the share growth of the usual list, on unseen data | Cannot prove that visits cause sales |
+| [Keystone](https://github.com/rajmodi262/keystone) · [demo](https://keystone-app-two.vercel.app) | Reads building documents and flags values that disagree | 68 tests run on every change | Shown on a demo project only |
+| [SnapPark](https://github.com/rajmodi262/snappark-spring) | Books parking bays so that only one driver can win | No double booking with 32 requests at once | No driver sign-in yet |
+| [Kolam Designer](https://github.com/rajmodi262/Kolam-and-Kaleidoscope-Designer-with-Chitra) · [demo](https://rajmodi262.github.io/Kolam-and-Kaleidoscope-Designer-with-Chitra/) | Draws South Indian kolam art and plays it as music | Team project for Smart India Hackathon 2025 | Photo reading needs clear pictures |
 
-<!-- ================= 5. HOLOGRAPHIC SYSTEMS COMMAND HUD & SECURITY TELEMETRY ================= -->
-<p align="center">
-  <img src="./titanium_hud_v2.svg" alt="Midnight Titanium Systems Command HUD & Production Telemetry" width="100%">
-</p>
+Two more for finance and public data: [Basel COREP](https://github.com/rajmodi262/basel-corep-reporting), a bank report checked with the regulator's own rules, and [CivicLedger](https://github.com/rajmodi262/CivicLedger), sixteen years of Chicago's budget matched to the cent.
 
-<!-- ================= 6. ANIMATED FULL-STACK & SYSTEMS PIPELINE ================= -->
-<p align="center">
-  <img src="./pipeline_hyper.svg" alt="Full-Stack & Systems Verification Pipeline Architecture" width="100%">
-</p>
+## Work
 
----
+Internship at Skoda Auto Volkswagen India's Academy, September 2025 to February 2026. I built the analytics part of a tool that books training rooms. Details are on my [portfolio](https://raj-modi-iota.vercel.app).
 
-<div align="center">
+## Open source
 
-## ⚡ Architectural Tenets & Engineering Ethos
+[Pull request 648](https://github.com/opendp/smartnoise-sdk/pull/648) to OpenDP SmartNoise, a privacy library. Waiting for review.
 
-> *"Good software solves the immediate problem. Resilient architecture scales horizontally, fails gracefully, and delivers deterministic sub-50ms performance under extreme load."*
+## Tools
 
-</div>
+Python, SQL, TypeScript, Java. scikit-learn, LightGBM, SHAP. LangGraph, Ollama. PostgreSQL, DuckDB. FastAPI, React, Next.js, Spring Boot. Docker, GitHub Actions. Power BI, Excel.
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🎯 Zero-Compromise Performance</h4>
-      <sub>Vectorized DuckDB analytics, sub-millisecond process isolation, lock-free ring buffers, and sub-50ms p95 latency under massive concurrency.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🛡️ Deterministic Verification</h4>
-      <sub>Automated statistical validation, Monte Carlo confidence intervals, Kolmogorov-Smirnov drift detection, and SHA-256 immutable audit ledgers.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>💎 Clean Architectural Boundaries</h4>
-      <sub>Linux cgroups v2 kernel sandboxing, seccomp-bpf syscall filtering, zero race conditions via atomic CAS locks, and self-documenting typed interfaces.</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- ================= 7. FLAGSHIP ENGINEERING REPOSITORIES ================= -->
-
-<div align="center">
-
-## 🚀 Flagship Engineering Deployments
-<sub>Featured production systems, high-concurrency engines, and automated verification platforms.</sub>
-<br/><br/>
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/rajmodi262/SynthProof" target="_blank">
-        <img src="./assets/synthproof_preview.svg" width="100%" style="border-radius: 10px;" />
-      </a>
-      <br/><br/>
-      <b>⚡ SynthProof — Synthetic Data Integrity &amp; Automated Verification Engine</b><br/>
-      <sub>Enterprise statistical verification engine auditing 29.4GB (80M rows) with 71ms p95 DuckDB queries, Monte Carlo confidence bounds, and SHA-256 audit ledger. 42 automated test suites.</sub>
-      <br/><br/>
-      <code>Python 3.12</code> • <code>DuckDB</code> • <code>NumPy</code> • <code>SciPy</code> • <code>PyArrow</code> • <code>Streamlit</code>
-      <br/><br/>
-      <a href="https://github.com/rajmodi262/SynthProof" target="_blank">
-        <img src="https://img.shields.io/badge/Demo-Live%20Engine-00ff9d?style=flat-square&logo=streamlit&logoColor=black" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/rajmodi262/SynthProof" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/rajmodi262" target="_blank">
-        <img src="./assets/snappark_preview.svg" width="100%" style="border-radius: 10px;" />
-      </a>
-      <br/><br/>
-      <b>🅿️ SnapPark — High-Concurrency Distributed Reservation Engine</b><br/>
-      <sub>Event-driven parking slot allocation engine featuring atomic CAS mutexes, Redis pub/sub locks, and ACID transactional integrity. Stress-tested to 10,000 rps with zero race collisions.</sub>
-      <br/><br/>
-      <code>Go</code> • <code>Python</code> • <code>Redis</code> • <code>PostgreSQL</code> • <code>WebSockets</code> • <code>Docker</code>
-      <br/><br/>
-      <a href="https://github.com/rajmodi262" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/rajmodi262" target="_blank">
-        <img src="./assets/burrow_preview.svg" width="100%" style="border-radius: 10px;" />
-      </a>
-      <br/><br/>
-      <b>🛡️ Burrow — Linux Kernel &amp; System Resource Sandboxing Engine</b><br/>
-      <sub>Ultra-fast unprivileged container runtime and process isolation sandbox in C++20. Leverages Linux cgroups v2, seccomp-bpf syscall filtering, and PID/net namespaces for sub-millisecond JIT isolation.</sub>
-      <br/><br/>
-      <code>C++20</code> • <code>Linux Kernel</code> • <code>cgroups v2</code> • <code>seccomp-bpf</code> • <code>POSIX</code>
-      <br/><br/>
-      <a href="https://github.com/rajmodi262" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/rajmodi262" target="_blank">
-        <img src="./assets/aquascan_preview.svg" width="100%" style="border-radius: 10px;" />
-      </a>
-      <br/><br/>
-      <b>🌊 AquaScan &amp; MissionOS — Real-Time Autonomous Edge Telemetry &amp; Vision</b><br/>
-      <sub>Embedded autonomous edge telemetry and computer vision pipeline for real-time sensor processing. Achieves deterministic 120 FPS throughput with zero frame drops and hardware-in-the-loop validation.</sub>
-      <br/><br/>
-      <code>Python</code> • <code>C++</code> • <code>OpenCV</code> • <code>NumPy</code> • <code>ZeroMQ</code> • <code>HIL Testing</code>
-      <br/><br/>
-      <a href="https://github.com/rajmodi262" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- ================= 8. CLASSIFIED TECH ARSENAL MATRIX ================= -->
-
-<div align="center">
-
-## 🛠️ Classified Tech Arsenal Matrix
-
-<table width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>⚙️ Systems &amp; Low-Level Runtimes</h4>
-      <img src="https://skillicons.dev/icons?i=cpp,c,python,go,rust,linux,bash&theme=dark&perline=7" alt="Systems Stack" />
-      <br/><br/>
-      <sub>C++20 • C • Python 3.12 • Go • Rust • Linux Kernel • POSIX • Bash Scripting</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>💾 Data Engines &amp; Distributed Storage</h4>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark&perline=7" alt="Database Stack" />
-      <br/><br/>
-      <sub>DuckDB (Columnar) • PostgreSQL (ACID) • Redis (In-Memory) • PyArrow • SQLite • Parquet</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>🧪 Testing, Verification &amp; Profiling</h4>
-      <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vscode,postman&theme=dark&perline=7" alt="DevOps Stack" />
-      <br/><br/>
-      <sub>Pytest (140+ Suites) • Google Benchmark • Valgrind • cgroups v2 • seccomp-bpf • Docker</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>🌐 Web, Telemetry &amp; Full-Stack</h4>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,html,css&theme=dark&perline=7" alt="Web Stack" />
-      <br/><br/>
-      <sub>Streamlit • React • Next.js • TypeScript • Tailwind CSS • WebSockets • Prometheus</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- ================= 9. AUTHENTICATED CONTACT DECK ================= -->
-
-<div align="center">
-
-## 📡 Authenticated Comms & Verification
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/rajmodi262" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Engineering-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=020617" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rajmodi262/SynthProof" target="_blank">
-    <img src="https://img.shields.io/badge/SynthProof-Live%20Engine-00ff9d?style=for-the-badge&logo=streamlit&logoColor=black&labelColor=020617" />
-  </a>
-  &nbsp;
-  <a href="mailto:rajmodi262@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Direct%20Inquiry-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617" />
-  </a>
-</p>
-
-<br/>
-
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center" valign="middle" width="160">
-      <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&data=https://github.com/rajmodi262&color=00ff9d&bgcolor=020617&margin=6" alt="GitHub QR Code" width="130" style="border-radius: 8px;" /><br/>
-      <sub>Scan to Connect</sub>
-    </td>
-    <td align="center" valign="middle" width="500">
-      <p align="left" style="font-family: monospace; font-size: 13px; line-height: 1.8; color: #a5d6ff;">
-        <code>&gt; engineer.status &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= "100% OPERATIONAL"</code><br/>
-        <code>&gt; primary.focus &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= "Deterministic Systems &amp; Verification"</code><br/>
-        <code>&gt; verification.standard = "Zero-Race CAS Locks // Sub-50ms p95"</code><br/>
-        <code>&gt; encrypted.signature &nbsp;&nbsp;= "SHA-256 // 0x262_MODI_SYS"</code>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,25:0284c7,50:0a2540,75:050f24,100:020409&height=120&section=footer&text=%22Deterministic+code.+Rigorous+automated+verification.%22&fontSize=14&fontColor=00ff9d&fontAlignY=68&reversal=true" />
-
-</div>
+Older repositories marked "College exercise" are from my second and third year.
